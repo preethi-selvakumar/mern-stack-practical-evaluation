@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: radial-gradient(circle, #2e3192, #1b1b1b);
+    color: #ffffff;
+}
+
+.main-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Heading*/
+.task-heading {
+    color: #ffffff;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #00f2fe;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.clock-container {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 15px;
+    border: 2px solid #00f2fe;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
+}
+
+.date-text {
+    font-size: 1.1rem;
+    color: #00f2fe;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.clock-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 15px;
+}
+
+.time-text {
+    font-size: 4.5rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.ampm-text {
+    font-size: 1.5rem;
+    color: #00f2fe;
+    font-weight: bold;
+}
+
+/* digital task mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+    .task-heading {
+        font-size: 1.4rem;
+        letter-spacing: 1px;
+    }
+
+    .clock-container {
+        padding: 25px 15px;
+        width: 90%;
+    }
+
+    .time-text {
+        font-size: 2.5rem;
+    }
+
+    .date-text {
+        font-size: 0.9rem;
+        letter-spacing: 2px;
+    }
+
+    .ampm-text {
+        font-size: 1.1rem;
+    }
+}

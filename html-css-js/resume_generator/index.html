@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Generator - Task 5</title>
+    <!-- font awesome icon link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="main-container no-print">
+        <h2><i class="fa-solid fa-file-invoice"></i> Resume Builder</h2>
+
+        <div class="input-form">
+            <div class="form-row">
+                <input type="text" id="name" placeholder="Full Name">
+                <input type="text" id="email" placeholder="Email Address">
+            </div>
+            <div class="form-row">
+                <input type="text" id="phone" placeholder="Phone Number">
+                <input type="text" id="address" placeholder="Location (City, State)">
+            </div>
+            <textarea id="summary" placeholder="Professional Summary (Brief about yourself)"></textarea>
+            <textarea id="education" placeholder="Education (Degree, College, Year)"></textarea>
+            <textarea id="skills" placeholder="Skills (HTML, CSS, JS, etc.)"></textarea>
+            <textarea id="experience" placeholder="Work Experience"></textarea>
+            <textarea id="projects" placeholder="Key Projects"></textarea>
+
+            <div class="btn-group">
+                <button onclick="generateResume()" class="gen-btn">Generate Preview</button>
+                <button onclick="downloadPDF()" id="printBtn" style="display:none;" class="print-btn">
+                    <i class="fa-solid fa-download"></i> Download as PDF
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="resume-preview" class="resume-template">
+        <header class="res-header">
+            <h1 id="res-name"></h1>
+            <div class="contact-info">
+                <p>
+                    <i class="fa-solid fa-envelope"></i> <span id="res-email"></span> |
+                    <i class="fa-solid fa-phone"></i> <span id="res-phone"></span> |
+                    <i class="fa-solid fa-location-dot"></i> <span id="res-address"></span>
+                </p>
+            </div>
+        </header>
+
+        <div class="res-content">
+            <section>
+                <h3>Professional Summary</h3>
+                <p id="res-summary"></p>
+            </section>
+
+            <section>
+                <h3>Education</h3>
+                <p id="res-education" style="white-space: pre-line;"></p>
+            </section>
+
+            <section>
+                <h3>Technical Skills</h3>
+                <p id="res-skills"></p>
+            </section>
+
+            <section>
+                <h3>Work Experience</h3>
+                <p id="res-experience" style="white-space: pre-line;"></p>
+            </section>
+
+            <section>
+                <h3>Projects</h3>
+                <p id="res-projects" style="white-space: pre-line;"></p>
+            </section>
+        </div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
